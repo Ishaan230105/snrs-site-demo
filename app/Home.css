@@ -1,3 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+    --navy-blue: #17212F;
+    --cream-bg: #F9F8F3;
+    --gold-accent: #B89A58;
+    --text-dark: #333333;
+    --text-light: #FFFFFF;
+    --transition: all 0.3s ease;
+}
+
 /* --- Hero Slideshow Section --- */
 .hero {
     position: relative;
@@ -58,6 +69,7 @@
     font-size: 54px;
     line-height: 1.2;
     margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
 }
 
 .hero-content p {
@@ -70,6 +82,82 @@
 .hero-buttons {
     display: flex;
     gap: 15px;
+}
+
+/* Base Utility Classes for Buttons */
+.btn {
+    padding: 12px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+    transition: var(--transition);
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: var(--gold-accent);
+    color: #fff;
+    border: 1px solid var(--gold-accent);
+}
+
+.btn-primary:hover {
+    background-color: transparent;
+    color: var(--gold-accent);
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+.btn-outline:hover {
+    background-color: #fff;
+    color: var(--navy-blue);
+}
+
+/* --- About Intro Section (The Bug Fix) --- */
+.about-intro {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 10%;
+    background-color: var(--cream-bg);
+}
+
+.intro-image-container {
+    flex: 1;
+    max-width: 500px;
+    flex-shrink: 0;
+}
+
+.intro-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    display: block;
+}
+
+.intro-content {
+    flex: 1;
+}
+
+.intro-content h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.intro-content p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 15px;
 }
 
 /* --- Stats Section (Beyond the Partners) --- */
@@ -100,6 +188,7 @@
     color: var(--navy-blue);
     font-size: 36px;
     margin-bottom: 15px;
+    font-family: 'Playfair Display', serif;
 }
 
 .stats-section p {
@@ -132,7 +221,7 @@
     color: #666;
 }
 
-/* Responsive adjustments for smaller screens */
+/* --- Responsive adjustments for smaller screens --- */
 @media (max-width: 900px) {
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -141,6 +230,15 @@
     
     .hero-content h1 {
         font-size: 40px;
+    }
+
+    .about-intro {
+        flex-direction: column;
+        padding: 50px 5%;
+    }
+    
+    .intro-image-container {
+        max-width: 100%;
     }
 }
 
