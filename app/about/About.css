@@ -1,0 +1,159 @@
+/* --- Global Spacing for the About Page --- */
+.about-page {
+    background-color: var(--cream-bg);
+    /* Removed padding-top here so the banner can slide under the navbar */
+}
+
+/* --- Image Banner (Fixes the gap) --- */
+.page-banner {
+    position: relative;
+    padding: 160px 10% 100px; /* Top padding pushes text below navbar */
+    text-align: center;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* High quality office/finance background */
+    background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2000&q=80');
+    background-size: cover;
+    background-position: center 40%;
+    z-index: 1;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Dark Navy overlay blends with the navbar and makes text pop */
+    background-color: rgba(23, 33, 47, 0.85);
+    z-index: 2;
+}
+
+.page-banner h1 {
+    color: var(--gold-accent);
+    font-size: 46px;
+    letter-spacing: 1.5px;
+    position: relative;
+    z-index: 3; /* Keeps text above the overlay */
+}
+
+/* --- Intro Section --- */
+.about-intro {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 80px 10%;
+    background-color: #fff;
+}
+
+/* ... Keep the rest of .intro-image-container, .intro-content, and .about-grid exactly as they were ... */
+
+.intro-image-container {
+    flex: 1;
+}
+
+.intro-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    border-radius: 4px;
+}
+
+.intro-content {
+    flex: 1.2;
+}
+
+.intro-content h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.intro-content p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+/* --- Grid Section --- */
+.about-grid-section {
+    padding: 80px 10%;
+    background-color: var(--cream-bg);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.grid-card {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-top: 4px solid var(--navy-blue);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: var(--transition);
+}
+
+.grid-card:hover {
+    transform: translateY(-5px);
+    border-top-color: var(--gold-accent);
+}
+
+.grid-card .icon {
+    width: 40px;
+    height: 40px;
+    color: var(--navy-blue);
+    margin-bottom: 25px;
+}
+
+.grid-card:hover .icon {
+    color: var(--gold-accent);
+}
+
+.grid-card h3 {
+    color: var(--navy-blue);
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.grid-card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .about-intro {
+        flex-direction: column;
+    }
+    
+    .about-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+    .about-hero h1 {
+        font-size: 40px;
+    }
+}

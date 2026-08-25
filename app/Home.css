@@ -1,0 +1,155 @@
+/* --- Hero Slideshow Section --- */
+.hero {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 10%;
+    overflow: hidden;
+}
+
+.slideshow {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out, transform 8s linear; /* Aesthetic zoom effect */
+    transform: scale(1);
+}
+
+.slide.active {
+    opacity: 1;
+    transform: scale(1.05); /* Slow zoom in */
+}
+
+/* Dark overlay to make text readable */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to right, rgba(10, 20, 30, 0.8) 0%, rgba(10, 20, 30, 0.3) 100%);
+    z-index: -1;
+}
+
+.hero-content {
+    color: var(--text-light);
+    max-width: 600px;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 54px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    font-weight: 300;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+/* --- Stats Section (Beyond the Partners) --- */
+.stats-section {
+    background-color: var(--cream-bg);
+    padding: 80px 10%;
+}
+
+.section-subtitle {
+    color: var(--navy-blue);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle::before {
+    content: "";
+    width: 40px;
+    height: 1px;
+    background-color: var(--gold-accent);
+}
+
+.stats-section h2 {
+    color: var(--navy-blue);
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.stats-section p {
+    color: #555;
+    margin-bottom: 50px;
+    max-width: 700px;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.stat-item {
+    border-left: 2px solid var(--gold-accent);
+    padding-left: 20px;
+}
+
+.stat-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    color: var(--navy-blue);
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: #666;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 900px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+    
+    .hero-content h1 {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+    }
+}

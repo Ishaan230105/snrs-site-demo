@@ -1,0 +1,177 @@
+/* --- Global Container --- */
+.links-page {
+    background-color: var(--cream-bg);
+}
+
+/* --- Hero Banner (Consistent across all pages) --- */
+.page-banner {
+    position: relative;
+    padding: 160px 10% 100px;
+    text-align: center;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.banner-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center 60%;
+    z-index: 1;
+}
+
+/* Abstract architecture/connection background for Links page */
+.links-bg {
+    background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=80');
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(23, 33, 47, 0.85);
+    z-index: 2;
+}
+
+.page-banner h1 {
+    color: var(--gold-accent);
+    font-size: 46px;
+    letter-spacing: 1.5px;
+    position: relative;
+    z-index: 3;
+}
+
+/* --- Links Section --- */
+.links-section {
+    padding: 80px 10%;
+}
+
+.links-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.links-header h2 {
+    color: var(--navy-blue);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.header-underline {
+    height: 3px;
+    width: 60px;
+    background-color: var(--gold-accent);
+    margin: 0 auto 20px auto;
+}
+
+.links-header p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* --- Masonry-style Grid --- */
+.links-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    align-items: start; /* Prevents cards from stretching vertically */
+}
+
+/* --- Category Cards --- */
+.category-card {
+    background-color: #fff;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    border-top: 4px solid var(--navy-blue);
+    padding: 30px;
+    transition: var(--transition);
+}
+
+.category-card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border-top-color: var(--gold-accent);
+}
+
+.category-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.category-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--gold-accent);
+}
+
+.category-header h3 {
+    color: var(--navy-blue);
+    font-size: 18px;
+    letter-spacing: 0.5px;
+}
+
+/* --- The Link List --- */
+.category-list {
+    list-style: none;
+}
+
+.category-list li {
+    margin-bottom: 15px;
+}
+
+.category-list li:last-child {
+    margin-bottom: 0;
+}
+
+.category-list a {
+    text-decoration: none;
+    color: #444;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: var(--transition);
+    line-height: 1.5;
+}
+
+.external-icon {
+    width: 14px;
+    height: 14px;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    margin-left: 10px;
+}
+
+.category-list a:hover {
+    color: var(--gold-accent);
+}
+
+.category-list a:hover .external-icon {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+    .links-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .links-grid {
+        grid-template-columns: 1fr;
+    }
+}
