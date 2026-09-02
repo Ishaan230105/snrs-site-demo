@@ -1,6 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
 
 :root {
+  --orange:#A51C45;
   --navy-blue: #17212F;
   --cream-bg: #F9F8F3;
   --gold-accent: #B89A58;

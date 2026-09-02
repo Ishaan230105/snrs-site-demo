@@ -3,15 +3,8 @@
 import { useState, useEffect } from 'react';
 import './Career.css';
 
-// Define a type for the job data coming from Google Sheets
 interface Job {
-  id: string;
-  title: string;
-  experience: string;
-  location: string;
-  type: string;
-  description: string;
-  qualifications: string;
+  id: string; title: string; experience: string; location: string; type: string; description: string; qualifications: string;
 }
 
 export default function Career() {
@@ -19,36 +12,29 @@ export default function Career() {
   const [expandedJob, setExpandedJob] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
 
-  // Replace this with your actual Google Sheet ID
   const SHEET_ID = '1qmV34lVzvBcnh81TfnNEYgj4v7E8u2teuI0KUXxz3ms'; 
 
   useEffect(() => {
-    // Fetch the Google Sheet data as JSON
     fetch(`https://opensheet.elk.sh/${SHEET_ID}/Sheet1`)
       .then(res => res.json())
       .then(data => {
-        // Only set data if it actually returned an array of jobs
-        if (Array.isArray(data)) {
-            setCurrentOpenings(data);
-        }
+        if (Array.isArray(data)) setCurrentOpenings(data);
         setLoading(false);
       })
       .catch(err => {
-        console.error("Failed to load jobs from Google Sheets", err);
+        console.error("Failed to load jobs", err);
         setLoading(false);
       });
   }, []);
 
-  const toggleJobDetails = (id: string) => {
-    setExpandedJob(expandedJob === id ? null : id);
-  };
+  const toggleJobDetails = (id: string) => setExpandedJob(expandedJob === id ? null : id);
 
   return (
-    <div className="career-page">
+    <div className="page-wrapper">
       <div className="page-banner">
         <div className="banner-bg career-bg"></div>
         <div className="banner-overlay"></div>
-        <h1>Build Your Career With Us</h1>
+        <h1>Build Your Career</h1>
       </div>
 
       <section className="career-section">
@@ -64,8 +50,7 @@ export default function Career() {
             currentOpenings.map((job) => (
               <div 
                 className={`job-card ${expandedJob === job.id ? 'expanded' : ''}`} 
-                key={job.id}
-                onClick={() => toggleJobDetails(job.id)}
+                key={job.id} onClick={() => toggleJobDetails(job.id)}
               >
                 <div className="job-summary">
                     <div className="job-info">
@@ -85,7 +70,6 @@ export default function Career() {
                         </svg>
                     </div>
                 </div>
-
                 {expandedJob === job.id && (
                     <div className="job-details">
                         <div className="detail-group">
@@ -109,12 +93,7 @@ export default function Career() {
             <h3>Submit Your Application</h3>
             <p className="form-subtitle">Fill out the form below and attach your resume. Our HR team will get back to you.</p>
             
-            <form 
-              className="application-form" 
-              action="https://formspree.io/f/mjybzozq" 
-              method="POST" 
-              encType="multipart/form-data"
-            >
+            <form className="application-form" action="https://formspree.io/f/mjybzozq" method="POST" encType="multipart/form-data">
                 <div className="form-row">
                     <div className="input-group">
                         <label>Position Applying For *</label>
@@ -158,8 +137,7 @@ export default function Career() {
                     <label>Current Address *</label>
                     <textarea name="Address" rows={3} required></textarea>
                 </div>
-
-                <button type="submit" className="submit-btn">Submit Application</button>
+                <button type="submit" className="btn btn-primary submit-btn">Submit Application</button>
             </form>
         </div>
       </section>

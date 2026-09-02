@@ -5,10 +5,10 @@ export default function Footer() {
     <footer>
       <div className="footer-grid">
         <div className="footer-col">
-          <h3>SNRS & Associates</h3>
+          <h3>S N R S & Associates</h3>
           <h4>Chartered Accountants</h4>
           <ul>
-            <p>Established in 1999, SNRS & Associates has built a strong legacy of professional excellence, integrity and trust. With extensive experience across audit, taxation, advisory, due diligence, assurance and and financial services, we are committed to delivering independent, quality-driven and timely solutions with the highest standards of professional care and client satisfaction.</p>
+            <p>Established in 1999, S N R S & Associates has built a strong legacy of professional excellence, integrity and trust. With extensive experience across audit, taxation, advisory, due diligence, assurance and financial services, we are committed to delivering independent, quality-driven and timely solutions with the highest standards of professional care and client satisfaction.</p>
           </ul>
         </div>
         <div className="footer-col">
@@ -26,7 +26,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="footer-bottom">
-        <div>© 2026 SNRS & Associates, Chartered Accountants. All rights reserved.</div>
+        <div>© 2026 S N R S & Associates, Chartered Accountants. All rights reserved.</div>
         <div>New Delhi • Greater Noida • Dhanbad</div>
       </div>
     </footer>

@@ -1,159 +1,202 @@
-/* --- Global Spacing for the About Page --- */
-.about-page {
-    background-color: var(--cream-bg);
-    /* Removed padding-top here so the banner can slide under the navbar */
+/* --- THIS MAKES IT HARD REFRESH PROOF FOR FONTS --- */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --corporate-brown: #4A3018; 
+    --bright-brown: #8B5A2B; 
+    --wealth-gold: #D97706; 
+    --paper-white: #FFFFFF; 
+    --ledger-light: #F8FAFC; 
+    --border-gray: #E2E8F0; 
+    --text-dark: #0F172A; 
+    --text-muted: #475569; 
+    --transition: all 0.3s ease;
 }
 
-/* --- Image Banner (Fixes the gap) --- */
+.page-wrapper { 
+    background-color: var(--paper-white); 
+}
+
+/* --- Shared Inner Page Banner Styles --- */
 .page-banner {
-    position: relative;
-    padding: 160px 10% 100px; /* Top padding pushes text below navbar */
-    text-align: center;
-    overflow: hidden;
+    position: relative; 
+    padding: 160px 10% 100px;
+    text-align: center; 
+    overflow: hidden; 
     display: flex;
-    align-items: center;
+    align-items: center; 
     justify-content: center;
 }
 
 .banner-bg {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
     height: 100%;
-    /* High quality office/finance background */
-    background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2000&q=80');
-    background-size: cover;
-    background-position: center 40%;
+    background-size: cover; 
+    background-position: center 40%; 
     z-index: 1;
 }
 
+.about-bg { 
+    background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=2000&q=80'); 
+}
+
 .banner-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
+    position: absolute; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
     height: 100%;
-    /* Dark Navy overlay blends with the navbar and makes text pop */
-    background-color: rgba(23, 33, 47, 0.85);
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(255, 255, 255, 0.4) 100%);
     z-index: 2;
 }
 
 .page-banner h1 {
-    color: var(--gold-accent);
-    font-size: 46px;
-    letter-spacing: 1.5px;
-    position: relative;
-    z-index: 3; /* Keeps text above the overlay */
+    color: var(--corporate-brown); 
+    font-family: 'Playfair Display', serif;
+    font-size: 56px; 
+    line-height: 1.15; 
+    font-weight: 700;
+    letter-spacing: -0.5px; 
+    position: relative; 
+    z-index: 3; 
+    margin: 0;
 }
 
-/* --- Intro Section --- */
-.about-intro {
-    display: flex;
-    align-items: center;
-    gap: 50px;
-    padding: 80px 10%;
-    background-color: #fff;
+/* --- About Intro Section --- */
+.about-intro { 
+    display: flex; 
+    align-items: center; 
+    gap: 60px; 
+    padding: 90px 10%; 
+    background-color: var(--paper-white); 
 }
 
-/* ... Keep the rest of .intro-image-container, .intro-content, and .about-grid exactly as they were ... */
-
-.intro-image-container {
-    flex: 1;
+.intro-image-container { 
+    flex: 1; 
+    max-width: 500px; 
+    position: relative; 
 }
 
-.intro-image {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-    border-radius: 4px;
+.intro-image-container::before {
+    content: ""; 
+    position: absolute; 
+    top: -20px; 
+    left: -20px; 
+    width: 100%; 
+    height: 100%;
+    background-image: radial-gradient(var(--bright-brown) 1px, transparent 1px);
+    background-size: 15px 15px; 
+    opacity: 0.1; 
+    z-index: 0;
 }
 
-.intro-content {
-    flex: 1.2;
+.intro-image { 
+    width: 100%; 
+    height: auto; 
+    object-fit: cover; 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05); 
+    border-radius: 4px; 
+    position: relative; 
+    z-index: 1; 
+    border: 1px solid var(--border-gray); 
 }
 
-.intro-content h2 {
-    color: var(--navy-blue);
-    font-size: 32px;
-    margin-bottom: 25px;
-    text-transform: uppercase;
-    letter-spacing: 1px;
+.intro-content { 
+    flex: 1.2; 
 }
 
-.intro-content p {
-    color: #555;
-    font-size: 15px;
-    line-height: 1.8;
-    margin-bottom: 20px;
-    text-align: justify;
+.intro-content h2 { 
+    color: var(--corporate-brown); 
+    font-family: 'Playfair Display', serif; 
+    font-size: 36px; 
+    margin-bottom: 25px; 
+    font-weight: 700; 
 }
 
-/* --- Grid Section --- */
-.about-grid-section {
-    padding: 80px 10%;
-    background-color: var(--cream-bg);
+.intro-content p { 
+    color: var(--text-muted); 
+    font-family: 'Inter', sans-serif; 
+    font-size: 16px; 
+    line-height: 1.8; 
+    margin-bottom: 20px; 
+    text-align: left; 
 }
 
-.about-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
+/* --- Content Grid --- */
+.info-grid-section {
+    padding: 90px 10%; 
+    background-color: var(--ledger-light);
+    border-top: 1px solid var(--border-gray);
+}
+
+.info-grid {
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr); 
     gap: 30px;
 }
 
 .grid-card {
-    background-color: #fff;
+    background-color: var(--paper-white); 
     padding: 40px 30px;
-    border-top: 4px solid var(--navy-blue);
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-radius: 6px; 
+    border: 1px solid var(--border-gray);
+    border-top: 4px solid var(--corporate-brown);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05); 
     transition: var(--transition);
 }
 
 .grid-card:hover {
-    transform: translateY(-5px);
-    border-top-color: var(--gold-accent);
+    transform: translateY(-5px); 
+    border-top-color: var(--wealth-gold);
+    box-shadow: 0 10px 15px -3px rgba(74, 48, 24, 0.08);
 }
 
 .grid-card .icon {
-    width: 40px;
-    height: 40px;
-    color: var(--navy-blue);
-    margin-bottom: 25px;
+    width: 40px; 
+    height: 40px; 
+    color: var(--corporate-brown);
+    margin-bottom: 25px; 
+    transition: var(--transition);
 }
 
-.grid-card:hover .icon {
-    color: var(--gold-accent);
+.grid-card:hover .icon { 
+    color: var(--wealth-gold); 
 }
 
 .grid-card h3 {
-    color: var(--navy-blue);
-    font-size: 20px;
-    margin-bottom: 20px;
+    color: var(--text-dark); 
+    font-family: 'Playfair Display', serif;
+    font-size: 22px; 
+    font-weight: 700; 
+    margin-bottom: 15px;
 }
 
 .grid-card p {
-    color: #666;
-    font-size: 14px;
+    color: var(--text-muted); 
+    font-family: 'Inter', sans-serif;
+    font-size: 15px; 
     line-height: 1.7;
 }
 
-/* Responsive Design */
-@media (max-width: 1024px) {
-    .about-intro {
-        flex-direction: column;
-    }
-    
-    .about-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
+/* --- Responsive Media Queries --- */
+@media (max-width: 992px) {
+    .page-banner h1 { font-size: 46px; }
+    .about-intro { flex-direction: column; padding: 70px 5%; gap: 40px; }
+    .intro-image-container { max-width: 100%; margin-bottom: 20px; }
+    .info-grid { grid-template-columns: repeat(2, 1fr); gap: 25px; }
+    .info-grid-section { padding: 70px 5%; }
 }
 
 @media (max-width: 768px) {
-    .about-grid {
-        grid-template-columns: 1fr;
-    }
-    .about-hero h1 {
-        font-size: 40px;
-    }
+    .page-banner h1 { font-size: 38px; }
+}
+
+@media (max-width: 600px) {
+    .page-banner h1 { font-size: 32px; }
+    .about-intro { padding: 60px 5%; }
+    .info-grid { grid-template-columns: 1fr; }
+    .info-grid-section { padding: 60px 5%; }
 }

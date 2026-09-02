@@ -1,11 +1,12 @@
+'use client';
+
 import './About.css';
 
 export default function About() {
   return (
-    <div className="about-page">
-      {/* Image Banner (Replaces the solid blue background) */}
+    <div className="page-wrapper">
       <div className="page-banner">
-        <div className="banner-bg"></div>
+        <div className="banner-bg about-bg"></div>
         <div className="banner-overlay"></div>
         <h1>About Us</h1>
       </div>
@@ -19,19 +20,21 @@ export default function About() {
             />
         </div>
         <div className="intro-content">
-            <h2>SNRS & ASSOCIATES</h2>
+            <h2>S N R S & ASSOCIATES</h2>
             <p>
-                SNRS & Associates, established in 1999, has more than 27 years of experience in conducting prestigious audits and providing premier financial advisory services. Based in New Delhi near ITO Metro Station, the firm has vast experience in Company Audit, Tax Audit, and Societies Audit.
+                S N R S & Associates, established in 1999, is a professionally managed Chartered Accountancy firm with over 27 years of experience in Audit, Assurance, Taxation and Financial Advisory Services.
             </p>
             <p>
-                Additionally, the firm possesses profound expertise in providing Taxation Services, including GST Returns, TDS Returns, and Income Tax Returns. Staffed by experienced Chartered Accountants, including Senior Partner CA Shailendra Nath, and a dedicated team of smart, intelligent article clerks, the firm provides precise financial solutions and guidance to clients.
+                Based in New Delhi, the firm has built a strong reputation for delivering quality-driven, dependable and insightful professional services to a diverse clientele. Our core expertise includes Statutory Audit, Internal Audit, Stock Audit, Tax Audit, GST, TDS and Income Tax Compliance, supported by a dedicated team of experienced professionals and committed articled staff.
+            </p>
+            <p>
+                With a strong emphasis on integrity, accuracy, confidentiality and professional excellence, we provide practical, timely and value-driven solutions tailored to the evolving needs of our clients.
             </p>
         </div>
       </section>
 
-      {/* Grid Section */}
-      <section className="about-grid-section">
-        <div className="about-grid">
+      <section className="info-grid-section">
+        <div className="info-grid">
             <div className="grid-card">
                 <div className="icon">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
