@@ -14,7 +14,7 @@ export default function About() {
       <section className="about-intro">
         <div className="intro-image-container">
             <img 
-              src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80" 
+              src="/image.png"
               alt="About SNRS & Associates" 
               className="intro-image" 
             />

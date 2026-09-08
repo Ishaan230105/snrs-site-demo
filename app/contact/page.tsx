@@ -23,8 +23,8 @@ export default function Contact() {
                 <h3>Head Office | New Delhi</h3>
                 <p>413, Pratap Bhawan,<br/>5, Bahadur Shah Zafar Marg,<br/>New Delhi – 110002</p>
                 <div className="contact-details">
-                    <span className="contact-text">Ph: 011-23730444, 9810136442</span>
-                    <span className="contact-text">shailnath@gmail.com</span>
+                    <span className="contact-text">Ph: 011-23730444</span>
+                    <span className="contact-text">snrscadel@gmail.com</span>
                 </div>
                 <a href="https://maps.google.com/?q=413,+Pratap+Bhawan,+5,+Bahadur+Shah+Zafar+Marg,+New+Delhi" target="_blank" rel="noopener noreferrer" className="btn btn-outline">View on Map</a>
             </div>
@@ -36,7 +36,7 @@ export default function Contact() {
                 <h3>Branch | Greater Noida</h3>
                 <p>C-004, Pocket P-7,<br/>Greater Noida,<br/>Uttar Pradesh – 201301</p>
                 <div className="contact-details">
-                    <span className="contact-text">Mob: +91 75032 01337, +91 70537 97129</span>
+                    <span className="contact-text">Mob: +91 75032 01337</span>
                     <span className="contact-text">ykrawat07@gmail.com</span>
                 </div>
                 <a href="https://maps.google.com/?q=C-004,+Pocket+P-7,+Greater+Noida,+Uttar+Pradesh" target="_blank" rel="noopener noreferrer" className="btn btn-outline">View on Map</a>

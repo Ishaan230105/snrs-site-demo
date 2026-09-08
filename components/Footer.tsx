@@ -15,14 +15,14 @@ export default function Footer() {
           <h4>🏛️ Head Office</h4>
           <p>📍413, Pratap Bhawan, 5, Bahadur Shah Zafar Marg,<br />New Delhi – 110002</p>
           <br />
-          <p>Tel: +91-11-23730444, +91-11-23730888<br />Fax: +91-11-23731888<br />Mobile: +91 98101 36442 / +91 99530 58730</p>
+          <p>Tel: +91-11-23730444, +91-11-23730888<br />Fax: +91-11-23731888<br /></p>
           <br />
         </div>
         <div className="footer-col">
           <h4>🏢 Branch Offices</h4>
-          <p>📍C-004, Mitra SAS Ltd, Pocket P-7, Greater Noida,<br />Uttar Pradesh – 201301<br />Mobile: +91 75032 01337</p>
+          <p>📍C-004, Mitra SAS Ltd, Pocket P-7, Greater Noida,<br />Uttar Pradesh – 201301<br /></p>
           <br /><br />
-          <p>📍Rasulbag, Post Bhaga, Thana Jharia,<br />Dhanbad – 828301<br />Mobile: +91 85859 94403</p>
+          <p>📍Rasulbag, Post Bhaga, Thana Jharia,<br />Dhanbad – 828301<br /></p>
         </div>
       </div>
       <div className="footer-bottom">
